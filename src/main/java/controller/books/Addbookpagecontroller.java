@@ -9,6 +9,7 @@ import javafx.scene.control.Alert;
 import javafx.scene.control.TextField;
 import javafx.stage.Stage;
 import model.BookDTO;
+import service.Addbookservice;
 
 import java.io.IOException;
 
@@ -32,7 +33,7 @@ public class Addbookpagecontroller {
     @FXML
     private TextField txtQuantity;
 
-    Addbookcontroller addbookcontroller = new Addbookcontroller();
+    Addbookservice addbookcontroller = new Addbookservice();
 
 
     public void addBookOnAction(ActionEvent event) {

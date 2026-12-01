@@ -1,4 +1,4 @@
-package controller.books;
+package service;
 
 import entity.Book;
 import model.BookDTO;
@@ -6,7 +6,7 @@ import org.hibernate.Session;
 import org.hibernate.Transaction;
 import util.Hibernateutil;
 
-public class Addbookcontroller {
+public class Addbookservice {
 
     Session session = Hibernateutil.getSessionFactory().openSession();
 
